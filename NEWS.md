@@ -1,4 +1,4 @@
-# discrim (development version)
+# discrim 1.2.0
 
 * The `sda` engine for `discrim_linear()` now registers `lambda`, `lambda.var`, `lambda.freqs`, and `diagonal` as tunable engine arguments, and the `earth` engine for `discrim_flexible()` now registers `nk`, so that they map to their corresponding dials parameters.
 
