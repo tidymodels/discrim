@@ -15,16 +15,16 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/tidymodels/discrim/blob/v1.1.0/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/tidymodels/discrim/blob/v1.2.0/DESCRIPTION)
 
-Hvitfeldt E, Kuhn M (2025). *discrim: Model Wrappers for Discriminant
-Analysis*. R package version 1.1.0,
+Hvitfeldt E, Kuhn M (2026). *discrim: Model Wrappers for Discriminant
+Analysis*. R package version 1.2.0,
 <https://github.com/tidymodels/discrim>.
 
     @Manual{,
       title = {discrim: Model Wrappers for Discriminant Analysis},
       author = {Emil Hvitfeldt and Max Kuhn},
-      year = {2025},
-      note = {R package version 1.1.0},
+      year = {2026},
+      note = {R package version 1.2.0},
       url = {https://github.com/tidymodels/discrim},
     }
