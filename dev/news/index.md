@@ -2,6 +2,10 @@
 
 ## discrim (development version)
 
+## discrim 1.2.0
+
+CRAN release: 2026-11-26
+
 - The `sda` engine for
   [`discrim_linear()`](https://parsnip.tidymodels.org/reference/discrim_linear.html)
   now registers `lambda`, `lambda.var`, `lambda.freqs`, and `diagonal`
